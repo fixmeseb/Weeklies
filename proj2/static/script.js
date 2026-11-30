@@ -34,6 +34,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     form.addEventListener('submit', async (e) => {
+      // "Clear these days" and "Order these days" send the form to their own routes
+      // (formaction): let the browser submit those normally.
+      if (e.submitter && e.submitter !== generateBtn) return;
       e.preventDefault();
       console.log('Menu generation form submitted');
       
