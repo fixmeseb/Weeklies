@@ -112,10 +112,13 @@ spiral review, which is what the instrument is for.
 
 ### The new claim for our delta
 
-[`docs/m0-variety.md`](m0-variety.md) states it in full: **how much variety the planner
-leaves on the table, measured against a proven optimum**, with
-[`scripts/eval_optimality.py`](../scripts/eval_optimality.py) as the instrument and a CI job
-that fails when the gap grows.
+[`docs/m0-project3.md`](m0-project3.md) states it in full, and it is the claim on the
+Project 3 poster: **the symbolic planner that replaced the LLM treats a budget as a
+constraint — five dinners inside a $60 cap, refused at $1 — and answers in milliseconds of
+one core rather than the minutes the local model took.** The instrument is
+[`scripts/eval_m0_project3.py`](../scripts/eval_m0_project3.py), gated in CI as the
+`m0-project3` job, with [`scripts/eval_optimality.py`](../scripts/eval_optimality.py) as
+supporting evidence that the search is worth its cost.
 
 ---
 
