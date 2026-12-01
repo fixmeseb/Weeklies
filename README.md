@@ -3,9 +3,9 @@
 
 [![CI](https://github.com/fixmeseb/Weeklies/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fixmeseb/Weeklies/actions/workflows/ci.yml)
 [![Docs](https://github.com/fixmeseb/Weeklies/actions/workflows/docs.yml/badge.svg?branch=main)](https://fixmeseb.github.io/Weeklies/)
-[![Tests](https://img.shields.io/badge/tests-2311%20passing-brightgreen.svg)](https://github.com/fixmeseb/Weeklies/actions/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/tests-2312%20passing-brightgreen.svg)](https://github.com/fixmeseb/Weeklies/actions/workflows/ci.yml)
 [![Coverage](https://img.shields.io/badge/coverage-98%25-brightgreen.svg)](https://github.com/fixmeseb/Weeklies/actions/workflows/ci.yml)
-[![Cypress specs](https://img.shields.io/badge/cypress-19%20specs-brightgreen?logo=cypress&logoColor=white)](proj2/cypress/e2e)
+[![Cypress specs](https://img.shields.io/badge/cypress-20%20specs-brightgreen?logo=cypress&logoColor=white)](proj2/cypress/e2e)
 [![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue.svg)](INSTALL.md)
 [![Flask](https://img.shields.io/badge/Flask-2.3.3-lightgrey?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](pyproject.toml)
@@ -79,7 +79,7 @@ Five milestones delivered since:
 - **[M4: Blueprint split behind `create_app()`](./docs/milestones.md#m4--a-blueprint-split-behind-an-application-factory)** — `Flask_app.py` from 2,793 lines to 76, across four blueprints.
 - **[M5: Insights, themes and schema migrations](./docs/milestones.md#m5--insights-themes-and-a-schema-that-can-move)** — an Insights tab, the Almanac theme system, and ten numbered migrations with a startup version check.
 
-Since the fork: **122 files added, 735 new test functions, 19 Cypress specs**, and every
+Since the fork: **126 files added, 736 new test functions, 20 Cypress specs**, and every
 inherited test still passing.
 
 - ➡️ **[What we inherited, what we added, what could come next →](./docs/milestones.md)**
@@ -189,7 +189,7 @@ Every push to any branch, and every pull request into `main` or `dev-branch`, ru
    `planner-optimality` job backs it up by measuring the planner's variety against a
    CP-SAT proven optimum — see [M0 (Project 3)](./docs/m0-project3.md)
 4. **Unit, integration and e2e tests** — `pytest` with `coverage`, uploaded to Codecov
-5. **Cypress** — 19 browser specs against a live Flask server on a seeded database
+5. **Cypress** — 20 browser specs against a live Flask server on a seeded database
 
 [`docs.yml`](./.github/workflows/docs.yml) runs when a push or a pull request into `main`
 touches `proj2/`, `scripts/`, `pdoc.toml` or the workflow itself. It builds the pdoc site and
@@ -285,8 +285,8 @@ README, which read as though they showed this team's work.
 |---------|----------------|-------------------|
 | **Sebastian Polge** | [@fixmeseb](https://github.com/fixmeseb) | Blueprint split behind `create_app()`, ordering rules and delivery details, Insights tab, Almanac theme system, schema versioning |
 | **Karthik Panicker** | [@KarthikPanicker2000](https://github.com/KarthikPanicker2000) | Restaurant sign-up and menu management (UI + JSON API), variety-score correction, planner restarts and optimality evals, Cypress specs |
-| **Carlos** | [@ccast44](https://github.com/ccast44) | Daily calorie/protein/carb/fat/sodium targets from USDA FoodData Central, allergen label rules, wallet and dish-refusal fixes |
-| **Cameron** | [@Tacho2](https://github.com/Tacho2) | Local-search strategy comparison in the planner demo, diet settings unified with plan optimization |
+| **Carlos Castilla Virelles** | [@ccast44](https://github.com/ccast44) | Daily calorie/protein/carb/fat/sodium targets from USDA FoodData Central, allergen label rules, wallet and dish-refusal fixes |
+| **Cameron Egbert** | [@Tacho2](https://github.com/Tacho2) | Local-search strategy comparison in the planner demo, diet settings unified with plan optimization |
 
 ### Project 2 — Fall 2026 (Upstream Team)
 
