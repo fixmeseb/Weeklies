@@ -182,9 +182,14 @@ Every push to any branch, and every pull request into `main` or `dev-branch`, ru
    their budget checks passing (90% of Weeklies sessions within budget against 70%
    manual). We report the number rather than move their threshold — see
    [M0](./docs/m0.md) for their claim and
-   [our own M0 claim](./docs/m0-variety.md) for the Project 3 delta
-3. **Unit, integration and e2e tests** — `pytest` with `coverage`, uploaded to Codecov
-4. **Cypress** — 19 browser specs against a live Flask server on a seeded database
+   [our own M0 claim](./docs/m0-project3.md) for the Project 3 delta
+3. **M0 (Project 3)** — our own claim, gated: the symbolic planner that replaced the LLM
+   plans five dinners inside a $60 cap, refuses the same request at $1, and does it in a
+   median **32 ms** of a single core against a baseline measured in minutes. The
+   `planner-optimality` job backs it up by measuring the planner's variety against a
+   CP-SAT proven optimum — see [M0 (Project 3)](./docs/m0-project3.md)
+4. **Unit, integration and e2e tests** — `pytest` with `coverage`, uploaded to Codecov
+5. **Cypress** — 19 browser specs against a live Flask server on a seeded database
 
 [`docs.yml`](./.github/workflows/docs.yml) runs when a push or a pull request into `main`
 touches `proj2/`, `scripts/`, `pdoc.toml` or the workflow itself. It builds the pdoc site and
