@@ -1,6 +1,8 @@
 
 # 🍽️ WEEKLIES — Intelligent Meal Planning and Delivery System
 
+> 🎬 **Project 3 videos** — [Teaser](https://drive.google.com/file/d/1XasLGLjjncoXMDLWJ_P6k2x5bvojpNE3/view?usp=drive_link) · [Feature walk-through](https://drive.google.com/file/d/10ITcMl-MdByPu8lPa5-JHT4FHdOK5q2v/view?usp=drive_link) (both need an NC State account)
+
 [![CI](https://github.com/fixmeseb/Weeklies/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fixmeseb/Weeklies/actions/workflows/ci.yml)
 [![Docs](https://github.com/fixmeseb/Weeklies/actions/workflows/docs.yml/badge.svg?branch=main)](https://fixmeseb.github.io/Weeklies/)
 [![Tests](https://img.shields.io/badge/tests-2312%20passing-brightgreen.svg)](https://github.com/fixmeseb/Weeklies/actions/workflows/ci.yml)
@@ -19,8 +21,6 @@
 [![Commit activity](https://img.shields.io/github/commit-activity/m/fixmeseb/Weeklies.svg)](https://github.com/fixmeseb/Weeklies/pulse)
 [![Repo size](https://img.shields.io/github/repo-size/fixmeseb/Weeklies.svg)](https://github.com/fixmeseb/Weeklies)
 <!-- DOI badge: add it here once the first release is archived. The previous badge pointed at 10.5281/zenodo.23535676, which is rdpatel2/Weeklies' Project 2 archive and lists none of this team. See CITATION.cff for the steps. -->
-
-> 🎬 **Project 3 videos** — [Teaser](https://drive.google.com/file/d/1XasLGLjjncoXMDLWJ_P6k2x5bvojpNE3/view?usp=drive_link) · [Feature walk-through](https://drive.google.com/file/d/10ITcMl-MdByPu8lPa5-JHT4FHdOK5q2v/view?usp=drive_link) (both need an NC State account)
 
 ---
 
