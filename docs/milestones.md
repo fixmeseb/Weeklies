@@ -126,11 +126,11 @@ supporting evidence that the search is worth its cost.
 
 Measured from the fork point `b951f60` to `main`:
 
-- **122 files added, 89 modified, 22 deleted** — +30,236 / −12,315 lines.
-- **39 new test files, 735 new test functions.** The course asks for 50, and calls 100
+- **126 files added, 89 modified, 23 deleted** — +30,736 / −12,446 lines.
+- **36 new test files, 736 new test functions.** The course asks for 50, and calls 100
   better.
-- **Cypress specs: 15 → 19.**
-- **2,311 tests passing at 98% line coverage**, on every push.
+- **Cypress specs: 15 → 20.**
+- **2,312 tests passing at 98% line coverage**, on every push.
 - **`proj2/Flask_app.py`: 2,793 lines → 76.**
 - Every inherited test still passes.
 
